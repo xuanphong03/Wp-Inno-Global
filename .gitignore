@@ -1,0 +1,9 @@
+# Composer
+/vendor/
+composer.lock
+
+# WordPress
+node_modules/
+.DS_Store
+*.log
+
